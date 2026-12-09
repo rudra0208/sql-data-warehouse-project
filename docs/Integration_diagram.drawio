@@ -1,0 +1,97 @@
+<mxfile host="app.diagrams.net">
+  <diagram name="Page-1" id="Cl18DVOlombfdSZJJOH2">
+    <mxGraphModel dx="1392" dy="715" grid="1" gridSize="10" guides="1" tooltips="1" connect="1" arrows="1" fold="1" page="0" pageScale="1" pageWidth="850" pageHeight="1100" math="0" shadow="0">
+      <root>
+        <mxCell id="0" />
+        <mxCell id="1" parent="0" />
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-2" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="CRM_CUST_INFO" vertex="1">
+          <mxGeometry height="90" width="250" y="310" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-4" parent="jC2FNbTbExN_xGUpMZEL-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="CST_ID" vertex="1">
+          <mxGeometry height="30" width="250" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-5" parent="jC2FNbTbExN_xGUpMZEL-2" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="CST_KEY" vertex="1">
+          <mxGeometry height="30" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-6" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="CRM_PRD_INFO" vertex="1">
+          <mxGeometry height="90" width="250" y="100" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-7" parent="jC2FNbTbExN_xGUpMZEL-6" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="PRD_ID" vertex="1">
+          <mxGeometry height="30" width="250" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-8" parent="jC2FNbTbExN_xGUpMZEL-6" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="PRD_KEY" vertex="1">
+          <mxGeometry height="30" width="250" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-12" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="CRM_SALES_DETAILS" vertex="1">
+          <mxGeometry height="90" width="230" x="-480" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-14" parent="jC2FNbTbExN_xGUpMZEL-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="SLS_PRD_KEY" vertex="1">
+          <mxGeometry height="30" width="230" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-15" parent="jC2FNbTbExN_xGUpMZEL-12" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="SLS_CUST_ID" vertex="1">
+          <mxGeometry height="30" width="230" y="60" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-16" edge="1" parent="1" source="jC2FNbTbExN_xGUpMZEL-14" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.667;entryDx=0;entryDy=0;entryPerimeter=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="jC2FNbTbExN_xGUpMZEL-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-17" edge="1" parent="1" source="jC2FNbTbExN_xGUpMZEL-15" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=1;exitY=0.5;exitDx=0;exitDy=0;entryX=0;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="jC2FNbTbExN_xGUpMZEL-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-18" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ERP_CUST_AZ12" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="200" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-19" parent="jC2FNbTbExN_xGUpMZEL-18" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="CID" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-35" edge="1" parent="1" source="jC2FNbTbExN_xGUpMZEL-22" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.75;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="jC2FNbTbExN_xGUpMZEL-2">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-22" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="ERP_LOC_A101" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="410" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-23" parent="jC2FNbTbExN_xGUpMZEL-22" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="CID" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-24" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;" value="ERP_CUST_AZ12" vertex="1">
+          <mxGeometry height="60" width="140" x="910" y="340" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-25" parent="jC2FNbTbExN_xGUpMZEL-24" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="CID" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-26" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;dashed=1;strokeWidth=2;" value="Transactionsal Records about Sales &amp;amp; Orders" vertex="1">
+          <mxGeometry height="60" width="160" x="-445" y="140" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-27" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;dashed=1;strokeWidth=2;" value="Current &amp;amp; Hostory Product Information" vertex="1">
+          <mxGeometry height="30" width="160" x="40" y="70" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-28" parent="1" style="rounded=0;whiteSpace=wrap;html=1;strokeColor=default;dashed=1;strokeWidth=2;" value="Customer Information" vertex="1">
+          <mxGeometry height="40" width="210" x="20" y="270" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-29" parent="1" style="swimlane;fontStyle=0;childLayout=stackLayout;horizontal=1;startSize=30;horizontalStack=0;resizeParent=1;resizeParentMax=0;resizeLast=0;collapsible=1;marginBottom=0;whiteSpace=wrap;html=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="erp_px_cat_g1v2" vertex="1">
+          <mxGeometry height="60" width="140" x="390" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-30" parent="jC2FNbTbExN_xGUpMZEL-29" style="text;strokeColor=none;fillColor=none;align=left;verticalAlign=middle;spacingLeft=4;spacingRight=4;overflow=hidden;points=[[0,0.5],[1,0.5]];portConstraint=eastwest;rotatable=0;whiteSpace=wrap;html=1;" value="id" vertex="1">
+          <mxGeometry height="30" width="140" y="30" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-33" edge="1" parent="1" source="jC2FNbTbExN_xGUpMZEL-30" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;exitX=0;exitY=0.5;exitDx=0;exitDy=0;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="jC2FNbTbExN_xGUpMZEL-8">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-34" edge="1" parent="1" source="jC2FNbTbExN_xGUpMZEL-19" style="edgeStyle=orthogonalEdgeStyle;rounded=0;orthogonalLoop=1;jettySize=auto;html=1;entryX=1;entryY=0.5;entryDx=0;entryDy=0;defaultLabelBackgroundColor=page;labelPadding=0 4;" target="jC2FNbTbExN_xGUpMZEL-4">
+          <mxGeometry relative="1" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-36" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;" value="" vertex="1">
+          <mxGeometry height="560" width="870" x="-580" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-37" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#dae8fc;strokeColor=#6c8ebf;" value="ERP" vertex="1">
+          <mxGeometry height="30" width="100" x="-190" y="-50" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-38" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=none;dashed=1;" value="" vertex="1">
+          <mxGeometry height="560" width="390" x="300" y="-20" as="geometry" />
+        </mxCell>
+        <mxCell id="jC2FNbTbExN_xGUpMZEL-39" parent="1" style="rounded=1;whiteSpace=wrap;html=1;roundedPerimeter=1;fillColor=#fff2cc;strokeColor=#d6b656;" value="CRM" vertex="1">
+          <mxGeometry height="30" width="100" x="445" y="-50" as="geometry" />
+        </mxCell>
+      </root>
+    </mxGraphModel>
+  </diagram>
+</mxfile>
